@@ -1,0 +1,43 @@
+pragyan-hms/
+├── README.md
+├── ARCHITECTURE.md
+├── docker-compose.yml
+├── backend/
+│   ├── package.json
+│   ├── tsconfig.json
+│   ├── .env
+│   └── src/
+│       ├── server.ts
+│       ├── config/
+│       │   ├── db.ts
+│       │   └── initDb.ts
+│       ├── middleware/
+│       │   └── upload.ts
+│       ├── utils/
+│       │   ├── encryption.ts
+│       │   ├── piiRedactor.ts
+│       │   └── validator.ts
+│       ├── agents/
+│       │   ├── triageAgent.ts
+│       │   ├── schedulingAgent.ts
+│       │   └── analystAgent.ts
+│       ├── services/
+│       │   └── orchestrator.ts
+│       └── routes/
+│           └── api.ts
+└── frontend/
+    ├── package.json
+    ├── tsconfig.json
+    ├── vite.config.ts
+    ├── tailwind.config.js
+    ├── index.html
+    └── src/
+        ├── main.tsx
+        ├── App.tsx
+        ├── pages/
+        │   ├── PatientDashboard.tsx
+        │   ├── DoctorDashboard.tsx
+        │   └── AdminDashboard.tsx
+        └── components/
+            ├── Chat.tsx
+            └── NavBar.tsx
